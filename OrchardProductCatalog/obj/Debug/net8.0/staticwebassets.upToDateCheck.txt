@@ -1,0 +1,3 @@
+wwwroot\.placeholder
+wwwroot\Default\is-cache\9\3\a\8\3\5\f\f\d\1\4\7\93a835ffd147.jpg
+wwwroot\Default\is-cache\9\3\a\8\3\5\f\f\d\1\4\7\93a835ffd147.meta
