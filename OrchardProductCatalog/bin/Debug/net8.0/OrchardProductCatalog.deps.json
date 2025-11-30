@@ -9,7 +9,8 @@
       "OrchardProductCatalog/1.0.0": {
         "dependencies": {
           "OrchardCore.Application.Cms.Targets": "2.2.1",
-          "OrchardCore.Logging.NLog": "2.2.1"
+          "OrchardCore.Logging.NLog": "2.2.1",
+          "ProductTheme": "1.0.0"
         },
         "runtime": {
           "OrchardProductCatalog.dll": {}
@@ -6869,6 +6870,20 @@
             "fileVersion": "2.6.0.0"
           }
         }
+      },
+      "ProductTheme/1.0.0": {
+        "dependencies": {
+          "OrchardCore.ContentManagement": "2.2.1",
+          "OrchardCore.DisplayManagement": "2.2.1",
+          "OrchardCore.ResourceManagement": "2.2.1",
+          "OrchardCore.Theme.Targets": "2.2.1"
+        },
+        "runtime": {
+          "ProductTheme.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
       }
     }
   },
@@ -9453,6 +9468,11 @@
       "sha512": "sha512-XE8a+11nZg0LRaf+RGABEWaHIf8yGd5w8v/Ra1iWxMBmAVzwuKbW7G21mS0U7w7sh1lYcgckInWGgnz4qyET8A==",
       "path": "zstring/2.6.0",
       "hashPath": "zstring.2.6.0.nupkg.sha512"
+    },
+    "ProductTheme/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     }
   }
 }

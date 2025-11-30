@@ -12,12 +12,14 @@ using System;
 using System.Reflection;
 
 [assembly: OrchardCore.Modules.Manifest.ModuleMarkerAttribute("ProductTheme", "Theme")]
+[assembly: OrchardCore.Modules.Manifest.ModuleAssetAttribute("Areas\\ProductTheme\\Views\\Home.liquid|C:\\Users\\Wanwi\\OneDrive\\Desktop\\ProductDemo\\" +
+    "ProductTheme\\Views\\Home.liquid")]
 [assembly: OrchardCore.Modules.Manifest.ModuleAssetAttribute("Areas\\ProductTheme\\Views\\Layout.liquid|C:\\Users\\Wanwi\\OneDrive\\Desktop\\ProductDem" +
     "o\\ProductTheme\\Views\\Layout.liquid")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProductTheme")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e1974bd3c66489ad2f5adde0f7ec2d48fa908633")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProductTheme")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProductTheme")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
