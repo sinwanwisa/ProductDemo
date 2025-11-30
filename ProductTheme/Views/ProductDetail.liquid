@@ -1,0 +1,36 @@
+﻿{% layout "Layout" %}
+
+{% assign p = Model.ContentItem %}
+
+<div class="product-detail">
+    <h1>{{ p.DisplayText }}</h1>
+
+    {% assign img = p.Content.Product.Image.Paths.first %}
+    {% if img %}
+        <img src="/media/{{ img }}" alt="{{ p.DisplayText }}" />
+    {% endif %}
+
+    <p class="price">฿{{ p.Content.Product.Price.Value }}</p>
+
+    <div class="desc">
+        {{ p.Content.Product.Detail.Html | raw }}
+    </div>
+</div>
+<style>
+.product-detail img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.product-detail .price {
+    font-weight: bold;
+    color: #d9534f;
+    margin: 10px 0;
+}
+
+.product-detail .desc {
+    margin-top: 20px;
+}
+
+</style>
