@@ -3,3 +3,4 @@ C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\ProductTheme\obj\Debug\net8.0\static
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\ProductTheme\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\ProductTheme\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\ProductTheme\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\ProductTheme\obj\Debug\net8.0\staticwebassets.build.json
