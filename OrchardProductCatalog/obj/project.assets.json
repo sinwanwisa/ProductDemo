@@ -10861,20 +10861,21 @@
           }
         }
       },
-      "ProductTheme/1.0.0": {
+      "ProjectTheme/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "OrchardCore.ContentManagement": "2.2.1",
           "OrchardCore.DisplayManagement": "2.2.1",
+          "OrchardCore.Module.Targets": "2.2.1",
           "OrchardCore.ResourceManagement": "2.2.1",
           "OrchardCore.Theme.Targets": "2.2.1"
         },
         "compile": {
-          "bin/placeholder/ProductTheme.dll": {}
+          "bin/placeholder/ProjectTheme.dll": {}
         },
         "runtime": {
-          "bin/placeholder/ProductTheme.dll": {}
+          "bin/placeholder/ProjectTheme.dll": {}
         },
         "frameworkReferences": [
           "Microsoft.AspNetCore.App"
@@ -26758,17 +26759,17 @@
         "zstring.nuspec"
       ]
     },
-    "ProductTheme/1.0.0": {
+    "ProjectTheme/1.0.0": {
       "type": "project",
-      "path": "../ProductTheme/ProductTheme.csproj",
-      "msbuildProject": "../ProductTheme/ProductTheme.csproj"
+      "path": "../ProjectTheme/ProjectTheme.csproj",
+      "msbuildProject": "../ProjectTheme/ProjectTheme.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
       "OrchardCore.Application.Cms.Targets >= 2.2.1",
       "OrchardCore.Logging.NLog >= 2.2.1",
-      "ProductTheme >= 1.0.0"
+      "ProjectTheme >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -26803,8 +26804,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\Wanwi\\OneDrive\\Desktop\\ProductDemo\\ProductTheme\\ProductTheme.csproj": {
-              "projectPath": "C:\\Users\\Wanwi\\OneDrive\\Desktop\\ProductDemo\\ProductTheme\\ProductTheme.csproj"
+            "C:\\Users\\Wanwi\\OneDrive\\Desktop\\ProductDemo\\ProjectTheme\\ProjectTheme.csproj": {
+              "projectPath": "C:\\Users\\Wanwi\\OneDrive\\Desktop\\ProductDemo\\ProjectTheme\\ProjectTheme.csproj"
             }
           }
         }

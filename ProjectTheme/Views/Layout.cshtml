@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] Product</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <!-- Header + Navbar -->
+    <header class="site-header"> 
+        <div class="container header-container"> 
+            <!-- Logo --> <div class="logo">
+                <a href="/"> <span class="logo-main">Project Demo</span>
+                    </a> 
+                    </div> 
+                    <!-- Navigation --> <nav class="navbar"> 
+                        <ul class="nav-list"> 
+                            <li><a href="/">Home</a></li>
+                            <li><a href="/products">Products</a></li> 
+                            <li><a href="/about">About</a></li> 
+                            <li><a href="/contact">Contact</a></li> 
+                        </ul> 
+                        </nav> 
+                        </div> 
+                        </header> <!-- Main Content -->
+    <main class="main-content"> 
+        @await RenderBodyAsync()
+        </main> <!-- Footer -->
+
+    <footer class="site-footer"> <
+        <div class="container footer-container">
+        <p>&copy; @DateTime.Now.Year - ProjectDemo. All rights reserved.</p> 
+        <p>Wanwisa Jankan</p> 
+    </div>
+    </footer>
+    <script src="~/js/site.js"></script>
+</body>
+</html>

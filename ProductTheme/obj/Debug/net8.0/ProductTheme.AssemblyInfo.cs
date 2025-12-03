@@ -21,7 +21,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProductTheme")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+19537a89e9e21101a53a943d29f180637ce372d8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b96f4c930e3dc495f56da21edd3aabe6076ee70")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProductTheme")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProductTheme")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
