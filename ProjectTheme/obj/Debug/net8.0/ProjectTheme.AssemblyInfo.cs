@@ -14,16 +14,12 @@ using System.Reflection;
 [assembly: OrchardCore.Modules.Manifest.ModuleMarkerAttribute("ProjectTheme", "Theme")]
 [assembly: OrchardCore.Modules.Manifest.ModuleAssetAttribute("Areas\\ProjectTheme\\Views\\Layout.cshtml|C:\\Users\\Wanwi\\OneDrive\\Desktop\\ProductDem" +
     "o\\ProjectTheme\\Views\\Layout.cshtml")]
-[assembly: OrchardCore.Modules.Manifest.ModuleAssetAttribute("Areas\\ProjectTheme\\Views\\ProductList.cshtml|C:\\Users\\Wanwi\\OneDrive\\Desktop\\Produ" +
-    "ctDemo\\ProjectTheme\\Views\\ProductList.cshtml")]
-[assembly: OrchardCore.Modules.Manifest.ModuleAssetAttribute("Areas\\ProjectTheme\\Views\\_ViewImports.cshtml|C:\\Users\\Wanwi\\OneDrive\\Desktop\\Prod" +
-    "uctDemo\\ProjectTheme\\Views\\_ViewImports.cshtml")]
 [assembly: OrchardCore.Modules.Manifest.ModuleAssetAttribute("Areas\\ProjectTheme\\Views\\_ViewStart.cshtml|C:\\Users\\Wanwi\\OneDrive\\Desktop\\Produc" +
     "tDemo\\ProjectTheme\\Views\\_ViewStart.cshtml")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProjectTheme")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b96f4c930e3dc495f56da21edd3aabe6076ee70")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6307e03ef70be2ecdba17cdd84d9379e7864e6a6")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProjectTheme")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProjectTheme")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

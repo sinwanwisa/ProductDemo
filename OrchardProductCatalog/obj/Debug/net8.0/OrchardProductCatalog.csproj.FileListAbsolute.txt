@@ -475,3 +475,5 @@ C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.pdb
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.genruntimeconfig.cache
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\ref\OrchardProductCatalog.dll
+C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.RazorAssemblyInfo.cache
+C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.RazorAssemblyInfo.cs
