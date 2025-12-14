@@ -4,7 +4,6 @@ using OrchardCore.Queries;
 
 namespace MyCompany.Website.Controllers
 {
-    // ⭐ กำหนดให้ Controller นี้เป็นหน้าแรก
     [Route("/")]
     public class ProductController : Controller
     {
@@ -15,7 +14,6 @@ namespace MyCompany.Website.Controllers
             _queryManager = queryManager;
         }
 
-        // ⭐ หน้า /
         [HttpGet]
         public async Task<IActionResult> Index()
         {

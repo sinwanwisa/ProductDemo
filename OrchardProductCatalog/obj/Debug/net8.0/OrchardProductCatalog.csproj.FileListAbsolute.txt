@@ -455,6 +455,8 @@ C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.csproj.CoreCompileInputs.cache
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.RazorAssemblyInfo.cache
+C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.RazorAssemblyInfo.cs
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.sourcelink.json
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\rjimswa.dswa.cache.json
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
@@ -472,5 +474,3 @@ C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.pdb
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.genruntimeconfig.cache
 C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\ref\OrchardProductCatalog.dll
-C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.RazorAssemblyInfo.cache
-C:\Users\Wanwi\OneDrive\Desktop\ProductDemo\OrchardProductCatalog\obj\Debug\net8.0\OrchardProductCatalog.RazorAssemblyInfo.cs
