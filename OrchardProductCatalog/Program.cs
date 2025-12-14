@@ -2,23 +2,21 @@
 
 var builder = WebApplication.CreateBuilder(args);
 
+// Logging (ถ้าใช้)
 builder.Host.UseNLogHost();
 
+// ⭐ สำคัญที่สุด
 builder.Services.AddOrchardCms();
-builder.Services.AddControllersWithViews();
 
 var app = builder.Build();
 
+// ไม่จำเป็น แต่ใส่ได้
 app.UseHttpsRedirection();
 app.UseStaticFiles();
 
 app.UseRouting();
 
-app.MapControllerRoute(
-    name: "product",
-    pattern: "{controller=Product}/{action=Index}/{id?}"
-);
-
-app.UseOrchardCore();  // <- OrchardCore หลังจาก MVC
+// ⭐ Orchard middleware
+app.UseOrchardCore();
 
 app.Run();

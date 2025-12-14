@@ -3,4 +3,11 @@
 }
 
 
-<h1>Hello MVC + Orchard Layout</h1>
+@model IEnumerable<OrchardCore.ContentManagement.ContentItem>
+
+<ul>
+    @foreach (var item in Model)
+    {
+        <li>@item.DisplayText</li>
+    }
+</ul>
