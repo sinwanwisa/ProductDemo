@@ -1,27 +1,28 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
 using OrchardCore.ContentManagement;
 using OrchardCore.Queries;
 
-namespace MyCompany.Website.Controllers
+namespace OrchardProductCatalog.Pages.Product
 {
-    [Route("/")]
-    public class ProductController : Controller
+    public class IndexModel : PageModel
     {
         private readonly IQueryManager _queryManager;
 
-        public ProductController(IQueryManager queryManager)
+        public IndexModel(IQueryManager queryManager)
         {
             _queryManager = queryManager;
         }
 
-        [HttpGet]
-        public async Task<IActionResult> Index()
+        public List<ContentItem> Products { get; set; } = new();
+
+        public async Task OnGetAsync()
         {
             var query = await _queryManager.GetQueryAsync("allProductList");
 
             if (query == null)
             {
-                return NotFound("Lucene query 'allProductList' not found");
+                return;
             }
 
             var result = await _queryManager.ExecuteQueryAsync(
@@ -29,11 +30,10 @@ namespace MyCompany.Website.Controllers
                 new Dictionary<string, object>()
             );
 
-            var products = result.Items
+            Products = result.Items
                 .Cast<ContentItem>()
                 .ToList();
 
-            return View(products);
         }
     }
 }

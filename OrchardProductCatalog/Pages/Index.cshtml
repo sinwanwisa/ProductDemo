@@ -1,15 +1,16 @@
-﻿@{
+﻿@page
+@model OrchardProductCatalog.Pages.Product.IndexModel
+@{
     Layout = "~/Views/Shared/Layout.cshtml";
     ViewData["Title"] = "Home";
 }
 
 @using OrchardCore.ContentManagement
 @using OrchardCore.Autoroute.Models
-@model IEnumerable<ContentItem>
 
 <div class="container">
     <div class="product-grid">
-        @foreach (var item in Model)
+        @foreach (var item in Model.Products)
         {
             var product = item.Content.Product;
 

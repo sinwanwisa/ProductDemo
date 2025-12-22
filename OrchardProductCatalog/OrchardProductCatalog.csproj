@@ -16,6 +16,7 @@
       <Watch Include="**\*.cs" Exclude="Recipes\**;Assets\**;node_modules\**\*;**\*.js.map;obj\**\*;bin\**\*" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Pages\Product\Index.cshtml.cs" />
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="Views\Shared\Layout.cshtml">
