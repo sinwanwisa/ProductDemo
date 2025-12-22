@@ -109,7 +109,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OrchardProductCatalog")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+19fda5b85fe0265e1a1c47462a5d403e8895e937")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+495e96213378fb1e6417ed9031bdf71992d2d52d")]
 [assembly: System.Reflection.AssemblyProductAttribute("OrchardProductCatalog")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OrchardProductCatalog")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

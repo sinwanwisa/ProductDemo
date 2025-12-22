@@ -47,3 +47,79 @@
 
 </body>
 </html>
+<style>
+    /* Reset นิดหน่อย */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    /* Layout กลาง */
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    /* ===== Header ===== */
+    .site-header {
+        background: #1f2937; /* เทาเข้ม */
+        color: #ffffff;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 64px;
+    }
+
+    /* Logo */
+    .logo a {
+        text-decoration: none;
+        color: #ffffff;
+    }
+
+    .logo-main {
+        font-size: 1.4rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+    }
+
+    /* Navbar */
+    .navbar .nav-list {
+        list-style: none;
+        display: flex;
+        gap: 24px;
+    }
+
+    .navbar a {
+        text-decoration: none;
+        color: #e5e7eb;
+        font-size: 0.95rem;
+        transition: color 0.2s ease;
+    }
+
+        .navbar a:hover {
+            color: #60a5fa; /* ฟ้า */
+        }
+    /* ===== Footer ===== */
+    .site-footer {
+        background: #111827;
+        color: #9ca3af;
+        padding: 24px 0;
+        margin-top: 40px;
+    }
+
+    .footer-container {
+        text-align: center;
+        font-size: 0.85rem;
+    }
+
+    .site-footer p {
+        margin: 6px 0;
+    }
+
+</style>
